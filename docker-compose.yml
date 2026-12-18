@@ -1,0 +1,30 @@
+services:
+
+  backend:
+    build:
+      context: ./backend
+
+    container_name: house-price-backend
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./backend/house_price_model.pkl:/app/house_price_model.pkl:ro
+      - ./backend/suburb_lookup.json:/app/suburb_lookup.json:ro
+
+
+  frontend:
+    build:
+      context: ./frontend
+
+    container_name: house-price-frontend
+
+    ports:
+      - "8501:8501"
+
+    environment:
+      BACKEND_URL: http://backend:8000
+
+    depends_on:
+      - backend
