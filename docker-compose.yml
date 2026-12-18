@@ -1,3 +1,5 @@
+name: house-price-app
+
 services:
 
   backend:
