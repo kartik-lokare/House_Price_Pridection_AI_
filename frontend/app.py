@@ -52,7 +52,7 @@ if submit:
         "car": car,
         "landsize": landsize,
         "building_area": (building_area if building_area > 10 else None),
-        "year_built": (year_built if year_built > 1800 else None}
+        "year_built": (year_built if year_built > 1800 else None)}
     try:
         response = requests.post(f"{BACKEND_URL}/predict",json=input_data,timeout=30)
         if response.status_code == 200:
