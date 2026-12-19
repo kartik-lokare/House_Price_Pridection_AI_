@@ -435,11 +435,6 @@ On every push or pull request to `main`:
 
 ---
 
-## 🤝 Contributing
-
-Contributions, issues and feature requests are welcome! Feel free to open an [issue](https://github.com/kartik-lokare/House_Price_Pridection_AI_/issues) or submit a pull request.
-
----
 
 ## 👤 Author
 
@@ -449,10 +444,4 @@ Contributions, issues and feature requests are welcome! Feel free to open an [is
 - 🐙 GitHub: [@kartik-lokare](https://github.com/kartik-lokare)
 - 📧 Email: [kartiklokare8@gmail.com](mailto:kartiklokare8@gmail.com)
 
----
 
-<div align="center">
-
-⭐ If you found this project useful, please consider giving it a star!
-
-</div>
