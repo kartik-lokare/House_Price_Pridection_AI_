@@ -16,13 +16,13 @@ def test_suburbs():
 def test_predict():
     with TestClient(app) as client:
         data = {"suburb": "Abbotsford",
-            "type": "House",
-            "rooms": 3,
-            "bathroom": 2,
-            "car": 1,
-            "landsize": 150,
-            "building_area": 120,
-            "year_built": 1990,}
+                "type": "House",
+                "rooms": 3,
+                "bathroom": 2,
+                "car": 1,
+                "landsize": 150,
+                "building_area": 120,
+                "year_built": 1990,}
         response = client.post("/predict", json=data)
         assert response.status_code == 200
         assert response.json()["predicted_price"] > 0
@@ -30,11 +30,11 @@ def test_predict():
 def test_predict_without_optional_fields():
     with TestClient(app) as client:
         data = {"suburb": "Abbotsford",
-            "type": "Unit",
-            "rooms": 2,
-            "bathroom": 1,
-            "car": 1,
-            "landsize": 0,}
+                "type": "Unit",
+                "rooms": 2,
+                "bathroom": 1,
+                "car": 1,
+                "landsize": 0,}
         response = client.post("/predict", json=data)
         assert response.status_code == 200
         assert response.json()["predicted_price"] > 0
