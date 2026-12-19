@@ -380,6 +380,8 @@ The project is deployed as **two separate Docker web services** on [Render](http
 
 🔗 **Live app:** https://house-price-pridection-ai-1.onrender.com
 
+---
+
 ### ⚙️ CI Pipeline (GitHub Actions)
 
 On every push or pull request to `main`:
