@@ -245,7 +245,7 @@ This project shows how a machine learning model can move from a notebook to a **
 - [ ] Show a price range (confidence interval) instead of a single value
 - [ ] Add map-based location selection
 - [ ] Retrain the model automatically on fresh data (MLOps pipeline)
-- [ ] Deploy to the cloud (AWS / Azure / GCP / Render / Hugging Face Spaces)
+
 - [ ] Add unit tests and API tests to the CI pipeline
 - [ ] Store prediction history in a database
 
@@ -291,11 +291,9 @@ This project is open source. Add a `LICENSE` file (e.g. MIT) to specify usage te
 
 **Kartik Lokare**
 
-| | |
-|---|---|
-| 🐙 **GitHub** | [@kartik-lokare](https://github.com/kartik-lokare) |
-| 💼 **LinkedIn** | `<!-- UPDATE: your LinkedIn URL -->` |
-| 📧 **Email** | `<!-- UPDATE: your email -->` |
+- 💼 LinkedIn: [linkedin.com/in/kartik-lokare](https://www.linkedin.com/in/kartik-lokare)
+- 🐙 GitHub: [@kartik-lokare](https://github.com/kartik-lokare)
+- 📧 Email: kartiklokare8@gmail.com
 
 ---
 
