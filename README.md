@@ -12,7 +12,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-HistGradientBoosting-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/kartik-lokare/House_Price_Pridection_AI_/actions)
 
-**[🚀 Try the Live App](https://house-price-pridection-ai-1.onrender.com)** &nbsp;|&nbsp; **[📂 GitHub Repository](https://github.com/kartik-lokare/House_Price_Pridection_AI_)**
+**[🚀 Try the Live App](https://house-price-pridection-ai-1.onrender.com)**
 
 </div>
 
