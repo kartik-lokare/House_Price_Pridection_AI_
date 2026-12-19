@@ -295,12 +295,4 @@ This project is open source. Add a `LICENSE` file (e.g. MIT) to specify usage te
 - 🐙 GitHub: [@kartik-lokare](https://github.com/kartik-lokare)
 - 📧 Email: kartiklokare8@gmail.com
 
----
 
-<div align="center">
-
-⭐ **If you found this project helpful, please give it a star!** ⭐
-
-*Made with ❤️ using Python and Machine Learning*
-
-</div>
